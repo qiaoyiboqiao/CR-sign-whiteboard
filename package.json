@@ -1,0 +1,7 @@
+{
+  "name": "traceboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "零依赖、可离线运行的桌面白板与函数图像工具"
+}
